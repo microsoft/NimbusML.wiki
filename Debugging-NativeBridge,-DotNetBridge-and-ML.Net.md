@@ -21,7 +21,7 @@ NOTE: The Python debugger in Visual Studio already supports debugging in to `PyB
     c:\Your\NimbusML\Repo> dependencies\Python3.7\python.exe -m pdb src\python\nimbusml\examples\ColumnDropper.py
     ```
 
-5. Set a break point in the any of the NimbusML python files with the `b(reak)` command.
+5. Set a break point in any of the NimbusML python files with the `b(reak)` command.
     Here, a breakpoint is set on line 19 in the main file (the one started in step 4).
 
     ```console
