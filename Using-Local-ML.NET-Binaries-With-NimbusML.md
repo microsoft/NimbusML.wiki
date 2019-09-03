@@ -114,7 +114,7 @@
     2. Build NimbusML.
 
         ```console
-        build --runTests
+        build --installPythonPackages
         ```
 
 Notes
