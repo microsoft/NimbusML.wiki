@@ -114,7 +114,19 @@
     2. Build NimbusML.
 
         ```console
+        build
+        ```
+
+        or, (to build and install the NimbusML wheel file in the dependencies python folder)
+
+        ```console
         build --installPythonPackages
+        ```
+
+        or, (to build, install the NimbusML wheel file and run all the tests)
+
+        ```console
+        build --runTests
         ```
 
 Notes
