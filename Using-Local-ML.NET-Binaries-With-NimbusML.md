@@ -95,7 +95,7 @@
     <PackageReference Include="Microsoft.ML.TimeSeries" Version="1.3.0-preview" />
     ```
 
-6. Build NimbusML and run the tests.
+6. Build NimbusML and optionally run the tests.
 
     1. Clean out the repository. This step is optional but recommended
        to make sure all the previous binaries have been discarded.
