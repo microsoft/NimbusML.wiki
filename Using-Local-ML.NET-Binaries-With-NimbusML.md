@@ -133,9 +133,8 @@ Notes
 -----
 
 - To remove the nuget cache, remove the `.nuget` folder in the home directory.
-  This is required every time that the local ML.Net packages are updated (while keeping
-  the version numbers fixed) so that the NimbusML build will not use the older cached
-  versions of the ML.Net packages.
+  This is required every time that the local ML.Net packages are updated so that
+  the NimbusML build will not use the outdated cached versions of the ML.Net packages.
 
 - To verify that NimbusML is using the ml.net binaries that were built locally,
   right click on any one of Microsoft.ML.*.dll in
