@@ -42,7 +42,7 @@
 
     3. Create the nuget packages out of the libraries built in step (2).
        Some users have reported requiring `-release` as an additional
-       argument to to the `build` command to produce release nuget packages.
+       argument to the `build` command to produce release nuget packages.
 
         ```console
         build -buildPackages
