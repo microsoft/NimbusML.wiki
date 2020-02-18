@@ -171,6 +171,5 @@ Notes
     ```
 
     If a specific version is required when building NimbusML,
-    replace the appended asterix in steps (3) and (4) with the
-    explicit version.
-    step (3) and (4) 
+    replace the `Version=""` attributes with the appended asterix
+    in steps (3) and (4) with the explicit version.
