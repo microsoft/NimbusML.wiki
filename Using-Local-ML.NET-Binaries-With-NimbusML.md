@@ -1,4 +1,4 @@
-1. Build ml.net.
+1. Build ML.Net.
 
     1. Build the libraries in either debug or release mode. Building in debug
        mode will add support for debugging from NimbusML in to ML.Net.
