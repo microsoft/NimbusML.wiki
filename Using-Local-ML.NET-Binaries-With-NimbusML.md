@@ -30,8 +30,8 @@
 
        If there are issues when running the above command, this might be because
        there are programs which are actively using some of the files that are
-       trying to be deleted. Try closing Visual Studio and stopping
-       with _End task_ in Task Manager any of its worker services which may be
+       trying to be deleted. Try closing Visual Studio and stopping,
+       with _End task_ in Task Manager, any of its worker services which may be
        running in the background.
 
     2. Build the libraries.
